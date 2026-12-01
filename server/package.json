@@ -13,6 +13,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@clerk/express": "^2.1.100",
     "@neondatabase/serverless": "^1.2.2",
     "@prisma/adapter-neon": "^7.10.1",
     "@prisma/client": "^7.10.1",
